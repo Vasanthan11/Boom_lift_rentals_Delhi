@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact – Boom & Scissor Lift Rentals in Delhi NCR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Contact us for boom lift, scissor lift and man lift rentals across Delhi NCR. Quick quotes, delivery support & machine availability."
+  />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+    body { background: #f7f7f7; color: #000000; }
+    main { padding-top: 90px; }
+    section { padding: 80px 20px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h1, h2, h3 { font-weight: 700; }
+
+    .tagline {
+      font-size: 14px; text-transform: uppercase; letter-spacing: 2px;
+      color: #854836; margin-bottom: 10px;
+    }
+
+    .btn-primary {
+      display: inline-block; padding: 12px 22px; border-radius: 999px;
+      background: #ffb22c; color: #000000; text-decoration: none;
+      font-weight: 600; font-size: 14px; text-transform: uppercase;
+      letter-spacing: 0.8px; transition: 0.3s; cursor: pointer; border: none;
+    }
+    .btn-primary:hover { background: #854836; color: #ffffff; }
+
+    /* CONTACT GRID */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .contact-box {
+      background: #ffffff; padding: 24px; border: 1px solid #e0e0e0;
+      border-radius: 12px;
+    }
+    .contact-list ul { list-style: none; margin-top: 10px; }
+    .contact-list li::before { content: "✔ "; color: #854836; font-weight: 600; }
+    .contact-list li {
+      margin-bottom: 8px;
+    }
+
+    /* ENQUIRY AREA */
+    .enquiry-header { text-align: center; max-width: 700px; margin: 0 auto 30px; }
+
+    /* POPUP ENQUIRY FORM */
+    .enquiry-modal {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,0.7); display: none;
+      justify-content: center; align-items: center;
+      z-index: 2000; padding: 20px;
+    }
+    .enquiry-modal.open { display: flex; }
+    .enquiry-modal-inner {
+      position: relative; max-width: 720px; width: 100%;
+      background: #f7f7f7; border-radius: 10px;
+      max-height: 90vh; overflow-y: auto;
+    }
+    .enquiry-modal-close {
+      position: absolute; top: 10px; right: 16px;
+      font-size: 26px; border: none; background: transparent;
+      cursor: pointer;
+    }
+
+    /* SCROLL REVEAL */
+    .reveal-left, .reveal-right {
+      opacity: 0; transform: translateX(40px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal-left { transform: translateX(-40px); }
+    .reveal-visible { opacity: 1; transform: translateX(0); }
+
+    @media (max-width: 850px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      section { padding: 60px 16px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <main>
+    <!-- CONTACT HERO -->
+    <section class="reveal-left">
+      <div class="container">
+        <div class="tagline">Contact Us</div>
+        <h1>Boom & Scissor Lift Rental in Delhi NCR</h1>
+        <p style="max-width:650px;margin-top:10px;color:#555;">
+          Contact us for quick rental quotes, machine availability, delivery support
+          and operator assistance across Delhi NCR.
+        </p>
+        <div class="section-cta" style="margin-top:20px;">
+          <button class="btn-primary js-open-enquiry">Send Quick Enquiry</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREAS WE SERVE -->
+    <section class="reveal-right">
+      <div class="container">
+        <h2>Areas we serve in Delhi NCR</h2>
+        <p style="margin:10px 0 20px;max-width:650px;color:#555;">
+          We deliver directly to your site – factories, malls, data centres, construction sites,
+          warehouses, showrooms and event locations.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-box contact-list">
+            <h3>Main Locations</h3>
+            <ul>
+              <li>Okhla Industrial Area</li>
+              <li>Noida & Greater Noida</li>
+              <li>Gurgaon / Manesar</li>
+              <li>Dwarka & Aerocity</li>
+              <li>Narela Industrial Zone</li>
+              <li>Patparganj / Mayapuri</li>
+              <li>Faridabad Industrial Belt</li>
+              <li>Badli / Bawana Area</li>
+            </ul>
+          </div>
+
+          <div class="contact-box contact-list">
+            <h3>Common Work Locations</h3>
+            <ul>
+              <li>Factories & assembly units</li>
+              <li>Warehouse & logistics hubs</li>
+              <li>Commercial building works</li>
+              <li>Fit-out & maintenance jobs</li>
+              <li>Malls & showrooms</li>
+              <li>Solar & electrical work</li>
+              <li>Event setup & branding</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY SECTION -->
+    <section id="enquiry-section" class="reveal-left">
+      <div class="container">
+        <div class="enquiry-header">
+          <div class="tagline">Enquiry</div>
+          <h2>Send us a quick rental enquiry</h2>
+          <p style="color:#555;margin-top:8px;">
+            Share your working height, duration, and site details.
+            We will recommend the correct lift and send a quick quote.
+          </p>
+        </div>
+
+        <div id="page-enquiry-form"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (BEFORE POPUP FORM) -->
+  <div id="footer"></div>
+
+  <!-- POPUP ENQUIRY FORM -->
+  <div class="enquiry-modal" id="enquiry-modal">
+    <div class="enquiry-modal-inner">
+      <button class="enquiry-modal-close js-close-enquiry">✖</button>
+      <div id="popup-enquiry-form"></div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script>
+    function loadFragment(targetId, url) {
+      var container = document.getElementById(targetId);
+      if (!container) return;
+      fetch(url).then(response => response.text()).then(html => container.innerHTML = html);
+    }
+
+    loadFragment("navbar", "navbar.html");
+    loadFragment("footer", "footer.html");
+    loadFragment("page-enquiry-form", "form.html");
+    loadFragment("popup-enquiry-form", "form.html");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      setTimeout(() => {
+        initNavbarToggle();
+        initEnquiryModal();
+        initScrollReveal();
+      }, 400);
+    });
+
+    function initNavbarToggle() {
+      const nav = document.getElementById("navLinks");
+      const ham = document.getElementById("hamburger");
+      const closeBtns = document.querySelectorAll(".close-btn");
+      if (ham && nav) ham.onclick = () => { nav.classList.add("open"); nav.style.right = "0"; };
+      closeBtns.forEach(btn => btn.onclick = () => { nav.classList.remove("open"); nav.style.right = "-100%"; });
+    }
+
+    function initEnquiryModal() {
+      const modal = document.getElementById("enquiry-modal");
+      const ctas = document.querySelectorAll(".js-open-enquiry");
+      const closeButtons = document.querySelectorAll(".js-close-enquiry");
+      ctas.forEach(btn => btn.onclick = e => { e.preventDefault(); modal.classList.add("open"); });
+      closeButtons.forEach(btn => btn.onclick = () => modal.classList.remove("open"));
+      modal.onclick = e => { if (e.target === modal) modal.classList.remove("open"); };
+    }
+
+    function initScrollReveal() {
+      const els = document.querySelectorAll(".reveal-left, .reveal-right");
+      if ("IntersectionObserver" in window) {
+        let obs = new IntersectionObserver((entries) => {
+          entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("reveal-visible"); obs.unobserve(e.target); }});
+        }, { threshold: 0.2 });
+        els.forEach(el => obs.observe(el));
+      } else {
+        els.forEach(el => el.classList.add("reveal-visible"));
+      }
+    }
+  </script>
+</body>
+</html>

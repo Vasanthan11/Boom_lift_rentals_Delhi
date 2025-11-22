@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Boomlift Rentals Delhi – Boom Lift & Scissor Lift Rental in Delhi NCR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Boomlift Rentals Delhi – boom lifts, scissor lifts and man lifts for hire in Delhi NCR. Reliable access equipment rentals for construction, maintenance, and industrial projects."
+  />
+
+  <!-- Fonts (same as navbar / form) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #000000;
+    }
+
+    main {
+      padding-top: 90px; /* space for fixed navbar */
+    }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1, h2, h3, h4 {
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .tagline {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #854836;
+      margin-bottom: 10px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #ffb22c;
+      color: #000000;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: #854836;
+      color: #ffffff;
+    }
+
+    .section-cta {
+      margin-top: 24px;
+    }
+
+    /* HERO SECTION – with background image + dark overlay */
+    .hero {
+      position: relative;
+      color: #ffffff;
+      padding-top: 110px;
+      padding-bottom: 220px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(120deg, rgba(0,0,0,0.8), rgba(0,0,0,0.7)),
+        url("./images/DB01-ba.jpg"); /* replace with your real image */
+      background-size: cover;
+      background-position: center;
+      filter: drop-shadow(0 30px 60px rgba(0,0,0,0.5));
+      z-index: -1;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      color: #ffffff;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #e0e0e0;
+      margin-bottom: 20px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 999px;
+      border: 1px solid #333;
+      padding: 6px 12px;
+      color: #ffb22c;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-right {
+      background: rgba(0, 0, 0, 0.65);
+      border-radius: 14px;
+      padding: 24px;
+      border: 1px solid #333333;
+    }
+
+    .hero-right h3 {
+      color: #ffb22c;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .hero-list {
+      list-style: none;
+      font-size: 14px;
+      color: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    .hero-list li::before {
+      content: "• ";
+      color: #ffb22c;
+    }
+
+    /* GENERIC SECTION HEADER */
+    .section-header {
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    .section-header h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      font-size: 16px;
+      color: #555555;
+      max-width: 650px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: #f7f7f7;
+      border: 1px solid #dddddd;
+      color: #854836;
+    }
+
+    /* SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .services-text p {
+      margin-bottom: 12px;
+      color: #555;
+    }
+
+    .areas-list {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .areas-list span {
+      display: inline-block;
+      margin-right: 8px;
+    }
+
+    .services-highlight {
+      margin-top: 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #854836;
+    }
+
+    .services-cards {
+      display: grid;
+      gap: 16px;
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+      border-top: 4px solid #ffb22c;
+      transition: 0.3s;
+    }
+
+    .service-card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #000000;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: #555555;
+    }
+
+    /* HOVER – services cards yellow with black text */
+    .service-card:hover {
+      background: #ffb22c;
+      border-top-color: #854836;
+    }
+
+    .service-card:hover h3,
+    .service-card:hover p {
+      color: #000000;
+    }
+
+    /* EQUIPMENT SECTION – full yellow background */
+    .equipment {
+      background: #ffb22c; /* full stretch yellow */
+    }
+
+    .equipment .section-header h2,
+    .equipment .section-header p,
+    .equipment .tagline {
+      color: #000000;
+    }
+
+    .equipment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .equipment-card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px;
+      border: 1px solid #e3e3e3;
+    }
+
+    .equipment-tag {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #854836;
+      margin-bottom: 6px;
+    }
+
+    .equipment-card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #000000;
+    }
+
+    .equipment-card p {
+      font-size: 14px;
+      color: #555555;
+    }
+
+    /* WHY US SECTION */
+    .why-us {
+      background: #ffffff;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .why-item {
+      background: #f7f7f7;
+      border-radius: 10px;
+      padding: 18px;
+      border-left: 4px solid #854836;
+      transition: 0.3s;
+    }
+
+    .why-label {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #000000;
+    }
+
+    .why-desc {
+      font-size: 13px;
+      color: #555;
+    }
+
+    /* HOVER – why us cards colour change */
+    .why-item:hover {
+      background: #ffb22c;
+      border-left-color: #000000;
+    }
+
+    .why-item:hover .why-label,
+    .why-item:hover .why-desc {
+      color: #000000;
+    }
+
+    /* INDUSTRIES SECTION */
+    .industries {
+      background: #f7f7f7;
+    }
+
+    .industries-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .industry-card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px;
+      border: 1px solid #e0e0e0;
+      transition: 0.3s;
+    }
+
+    .industry-card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: #000000;
+    }
+
+    .industry-card p {
+      font-size: 14px;
+      color: #555555;
+    }
+
+    .industry-card:hover {
+      border-color: #854836;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    }
+
+    /* GALLERY SECTION – HORIZONTAL SCROLL */
+    .gallery {
+      background: #ffffff;
+    }
+
+    .gallery-header {
+      margin-bottom: 18px;
+    }
+
+    .gallery-header p {
+      color: #555;
+      font-size: 15px;
+      max-width: 600px;
+    }
+
+    .gallery-track-wrapper {
+      overflow-x: auto;
+      padding-bottom: 10px;
+      margin-bottom: 6px;
+    }
+
+    .gallery-track {
+      display: flex;
+      gap: 16px;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 4px;
+    }
+
+    .gallery-item {
+      min-width: 260px;
+      max-width: 320px;
+      background: #f7f7f7;
+      border-radius: 12px;
+      overflow: hidden;
+      scroll-snap-align: start;
+      border: 1px solid #e0e0e0;
+      cursor: pointer;
+    }
+
+    .gallery-image {
+      width: 100%;
+      height: 170px;
+      background-size: cover;
+      background-position: center;
+      background-color: #000000;
+    }
+
+    /* placeholders – replace with real images */
+    .g1 { background-image: url("./images/DB01.webp"); }
+    .g2 { background-image: url("./images/DS01.jpg"); }
+    .g3 { background-image: url("./images/DBS01.jpg"); }
+    .g4 { background-image: url("./images/DS02.jpg"); }
+    .g5 { background-image: url("./images/DB07.jpg"); }
+
+    .gallery-body {
+      padding: 12px 14px 16px;
+    }
+
+    .gallery-body p {
+      font-size: 13px;
+      color: #555;
+    }
+
+    .gallery-note {
+      font-size: 12px;
+      color: #777;
+      margin-top: 6px;
+    }
+
+    /* ENQUIRY SECTION WRAPPER FOR FORM (still visible on page) */
+    .enquiry-wrapper {
+      background: #f7f7f7;
+    }
+
+    .enquiry-top {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .enquiry-top h2 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .enquiry-top p {
+      font-size: 15px;
+      color: #555;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    /* MODAL FOR ENQUIRY FORM */
+    .enquiry-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+
+    .enquiry-modal.open {
+      display: flex;
+    }
+
+    .enquiry-modal-inner {
+      position: relative;
+      width: 100%;
+      max-width: 720px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 10px;
+      background: #f7f7f7;
+    }
+
+    .enquiry-modal-close {
+      position: absolute;
+      top: 10px;
+      right: 16px;
+      font-size: 26px;
+      background: transparent;
+      border: none;
+      color: #000;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    /* SCROLL REVEAL ANIMATIONS */
+    .reveal-left,
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal-left {
+      transform: translateX(-40px);
+    }
+
+    .reveal-visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .why-grid,
+      .industries-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 650px) {
+      section {
+        padding: 60px 16px;
+      }
+
+      .equipment-grid,
+      .why-grid,
+      .industries-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR LOADED VIA FRAGMENT -->
+  <div id="navbar"></div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero reveal-left">
+      <div class="container hero-inner">
+        <div>
+          <div class="tagline" style="color: #ffb22c;">Access Equipment Rental · Delhi NCR</div>
+          <h1>Boom Lift & Scissor Lift Rentals <br>in Delhi</h1>
+          <p>
+            Hire boom lifts, scissor lifts, and man lifts for construction, industrial
+            maintenance, and commercial projects across Delhi NCR – with reliable support
+            and clear pricing.
+          </p>
+
+          <div class="hero-badges">
+            <span class="hero-badge">Delhi · Noida · Gurugram · Faridabad · Ghaziabad</span>
+            <span class="hero-badge">Boom Lifts · Scissor Lifts · Man Lifts</span>
+          </div>
+
+          <a href="#" class="btn-primary js-open-enquiry">Rent Your Lift Now</a>
+        </div>
+
+        <div class="hero-right">
+          <h3>Height access made easy in Delhi</h3>
+          <ul class="hero-list">
+            <li>Rental options for 1 day, short-term, and long-term projects.</li>
+            <li>Delivery, setup, and pickup planned around your site schedule.</li>
+            <li>Support for construction, façade work, MEP, signage, and more.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES + AREAS SECTION -->
+    <section class="reveal-right">
+      <div class="container services-grid">
+        <div class="services-text">
+          <div class="section-header">
+            <div class="tagline">Services · Delhi NCR</div>
+            <h2>Access equipment rentals & areas we serve</h2>
+            <p>
+              We focus exclusively on access equipment rentals in and around Delhi NCR –
+              supporting industrial estates, factories, commercial buildings, and
+              infrastructure projects.
+            </p>
+          </div>
+
+          <p>
+            Whether your work is in Okhla, Noida, Gurugram, Dwarka, Mayapuri, Faridabad,
+            or any major industrial belt, we coordinate delivery, setup, and pickup based
+            on your working hours and shift timings.
+          </p>
+
+          <div class="areas-list">
+            <span>Delhi city</span>·
+            <span>Noida & Greater Noida</span>·
+            <span>Gurugram</span>·
+            <span>Faridabad</span>·
+            <span>Ghaziabad</span>
+          </div>
+
+          <p class="services-highlight">
+            Share your site location, height requirement, and schedule – we’ll suggest the
+            right Boom Lift or scissor lift for your job.
+          </p>
+
+          <div class="section-cta">
+            <a href="#" class="btn-primary js-open-enquiry">Plan Your Rental</a>
+          </div>
+        </div>
+
+        <div class="services-cards">
+          <div class="service-card">
+            <h3>Boom Lift Rentals in Delhi</h3>
+            <p>
+              Ideal for façade work, glazing, signage, lighting, and outdoor maintenance on
+              commercial, industrial, and infrastructure projects across Delhi NCR.
+            </p>
+          </div>
+          <div class="service-card">
+            <h3>Scissor Lift Rentals in Delhi</h3>
+            <p>
+              Perfect for indoor work in malls, factories, warehouses, data centers, and
+              airports where safe vertical access is required with a stable platform.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPMENT TYPES SECTION -->
+    <section class="equipment reveal-left">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Equipment</div>
+          <h2>Boom lifts, scissor lifts & man lifts</h2>
+          <p>
+            Choose from our fleet of boom lifts, scissor lifts, and man lifts suited for
+            different working heights and site conditions in Delhi NCR.
+          </p>
+        </div>
+
+        <div class="equipment-grid">
+          <div class="equipment-card">
+            <div class="equipment-tag">Articulated & Telescopic</div>
+            <h3>Boom Lifts</h3>
+            <p>
+              Reach complex, hard-to-access areas for façade finishing, signage, glass
+              replacement, and plant maintenance with safe outreach and rotation.
+            </p>
+          </div>
+          <div class="equipment-card">
+            <div class="equipment-tag">Electric & Diesel</div>
+            <h3>Scissor Lifts</h3>
+            <p>
+              Best suited for indoor and semi-indoor work where a stable vertical platform
+              is needed for installation, inspection, and maintenance tasks.
+            </p>
+          </div>
+          <div class="equipment-card">
+            <div class="equipment-tag">Compact Access</div>
+            <h3>Man Lifts</h3>
+            <p>
+              Ideal for quick access in tight spaces, small maintenance jobs, and sites
+              with narrow entry points, without compromising on safety.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-cta">
+          <a href="#" class="btn-primary js-open-enquiry">Check Equipment Availability</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section class="why-us reveal-right">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Why us</div>
+          <h2>Why choose Boomlift Rentals Delhi?</h2>
+          <p>
+            We combine reliable access equipment with responsive support – focused on the
+            needs of contractors, maintenance teams, and project managers in Delhi NCR.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-label">24/7 Support</div>
+            <div class="why-desc">
+              Assistance for breakdowns, extensions, and scheduling changes.
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-label">Competitive Pricing</div>
+            <div class="why-desc">
+              Transparent daily, weekly, and monthly rental options.
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-label">Experienced Operators</div>
+            <div class="why-desc">
+              Trained Boom Lift and scissor lift operators with safety-focused approach.
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-label">Well-Maintained Machines</div>
+            <div class="why-desc">
+              Regular service and inspections for reliable uptime on site.
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-label">Fast Delivery</div>
+            <div class="why-desc">
+              Quick deployment across major industrial and commercial zones.
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-label">Safety & Compliance</div>
+            <div class="why-desc">
+              Machines supplied with valid certifications and safety checks.
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta" style="text-align:center;">
+          <a href="#" class="btn-primary js-open-enquiry">Talk to Our Rental Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES SECTION -->
+    <section class="industries reveal-left">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Industries</div>
+          <h2>Industries we serve in Delhi NCR</h2>
+          <p>
+            Our boom lifts, scissor lifts, and man lifts support a wide range of industrial,
+            commercial, and infrastructure projects across Delhi NCR.
+          </p>
+        </div>
+
+        <div class="industries-grid">
+          <div class="industry-card">
+            <h3>Construction Sites</h3>
+            <p>
+              Safe height access for façade work, cladding, painting, and structure finishing.
+            </p>
+          </div>
+          <div class="industry-card">
+            <h3>Factory Maintenance</h3>
+            <p>
+              Support for plant shutdowns, crane maintenance, pipeline access, and structural checks.
+            </p>
+          </div>
+          <div class="industry-card">
+            <h3>Warehouses & Logistics</h3>
+            <p>
+              Ideal for racking installation, lighting, repairs, and roof inspection inside large sheds.
+            </p>
+          </div>
+          <div class="industry-card">
+            <h3>Events & Exhibitions</h3>
+            <p>
+              Temporary structures, lighting rigs, branding, and stage setup in event venues.
+            </p>
+          </div>
+          <div class="industry-card">
+            <h3>Electrical & HVAC</h3>
+            <p>
+              Cable tray, ducting, AC installation, and services at safe working heights.
+            </p>
+          </div>
+          <div class="industry-card">
+            <h3>Cleaning & Facade</h3>
+            <p>
+              Glass cleaning, façade washing, and signboard cleaning for high-rise buildings.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-cta" style="text-align:center;">
+          <a href="#" class="btn-primary js-open-enquiry">Get Lifts for Your Site</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION – HORIZONTAL SCROLL -->
+    <section class="gallery reveal-right">
+      <div class="container">
+        <div class="gallery-header">
+          <div class="tagline">Gallery</div>
+          <h2>Boom Lift & scissor lifts in action</h2>
+          <p>
+            A quick look at typical rental deployments around Delhi NCR – at factories,
+            warehouses, malls, and commercial projects using boom lifts, scissor lifts,
+            and man lifts.
+          </p>
+        </div>
+
+        <div class="gallery-track-wrapper">
+          <div class="gallery-track">
+            <article class="gallery-item">
+              <div class="gallery-image g1"></div>
+              <div class="gallery-body">
+                <p>Exterior cladding and glass work using boom lifts on multi-storey buildings.</p>
+              </div>
+            </article>
+            <article class="gallery-item">
+              <div class="gallery-image g2"></div>
+              <div class="gallery-body">
+                <p>Scissor lifts for racking, lighting, and MEP work inside large warehouses.</p>
+              </div>
+            </article>
+            <article class="gallery-item">
+              <div class="gallery-image g3"></div>
+              <div class="gallery-body">
+                <p>Compact access solutions for production areas with narrow entry and tight movement.</p>
+              </div>
+            </article>
+            <article class="gallery-item">
+              <div class="gallery-image g4"></div>
+              <div class="gallery-body">
+                <p>Indoor scissor lifts for ceiling and services work in malls and atriums.</p>
+              </div>
+            </article>
+            <article class="gallery-item">
+              <div class="gallery-image g5"></div>
+              <div class="gallery-body">
+                <p>Signage and façade work along major commercial corridors in Delhi NCR.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <p class="gallery-note">
+          *Images are representative – actual boom lifts, scissor lifts, and man lifts may vary
+          based on project requirement and availability.
+        </p>
+
+        <div class="section-cta" style="text-align:center;">
+          <a href="#" class="btn-primary js-open-enquiry">Use Lifts Like These for Your Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY SECTION (WITH FORM FRAGMENT VISIBLE ON PAGE) -->
+    <section id="enquiry-section" class="enquiry-wrapper reveal-left">
+      <div class="container">
+        <div class="enquiry-top">
+          <div class="tagline">Enquiry</div>
+          <h2>Plan your lift rental in Delhi NCR</h2>
+          <p>
+            Share your project details – working height, type of work, and location in Delhi NCR.
+            We’ll recommend the right boom lift, scissor lift, or man lift and send a clear proposal.
+          </p>
+        </div>
+
+        <!-- FORM LOADED HERE (page section) -->
+        <div id="home-enquiry-form"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER FRAGMENT -->
+  <div id="footer"></div>
+
+  <!-- MODAL FOR POPUP ENQUIRY -->
+  <div class="enquiry-modal" id="enquiry-modal">
+    <div class="enquiry-modal-inner">
+      <button class="enquiry-modal-close js-close-enquiry" aria-label="Close enquiry form">✖</button>
+      <div id="popup-enquiry-form"></div>
+    </div>
+  </div>
+
+  <script>
+    // Fragment loader (navbar, footer, form)
+    function loadFragment(targetId, url) {
+      var container = document.getElementById(targetId);
+      if (!container) return;
+
+      fetch(url)
+        .then(function (response) {
+          return response.text();
+        })
+        .then(function (html) {
+          container.innerHTML = html;
+        })
+        .catch(function (error) {
+          console.error("Error loading fragment:", url, error);
+        });
+    }
+
+    loadFragment("navbar", "navbar.html");
+
+    
+    loadFragment("footer", "footer.html");
+    loadFragment("home-enquiry-form", "form.html");
+    loadFragment("popup-enquiry-form", "form.html"); // same form inside popup
+
+    // Scroll reveal animations + popup logic
+    document.addEventListener("DOMContentLoaded", function () {
+      var revealEls = [].slice.call(
+        document.querySelectorAll(".reveal-left, .reveal-right")
+      );
+
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("reveal-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.2 }
+        );
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add("reveal-visible");
+        });
+      }
+
+      // POPUP ENQUIRY LOGIC
+      var modal = document.getElementById("enquiry-modal");
+
+      function openEnquiryModal(e) {
+        if (e) e.preventDefault();
+        if (modal) {
+          modal.classList.add("open");
+        }
+      }
+
+      function closeEnquiryModal() {
+        if (modal) {
+          modal.classList.remove("open");
+        }
+      }
+
+      // Buttons that open the enquiry modal
+      var ctaButtons = document.querySelectorAll(".js-open-enquiry");
+      ctaButtons.forEach(function (btn) {
+        btn.addEventListener("click", function (e) {
+          openEnquiryModal(e);
+        });
+      });
+
+      // Gallery images click -> open modal
+      var galleryImages = document.querySelectorAll(".gallery-image, .gallery-item");
+      galleryImages.forEach(function (el) {
+        el.addEventListener("click", function () {
+          openEnquiryModal();
+        });
+      });
+
+      // Close buttons
+      var closeButtons = document.querySelectorAll(".js-close-enquiry");
+      closeButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          closeEnquiryModal();
+        });
+      });
+
+      // Click on overlay to close
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) {
+            closeEnquiryModal();
+          }
+        });
+      }
+    });
+  </script>
+  <script>
+  // Wait until navbar loads
+  function initNavbarToggle() {
+    const nav = document.getElementById('navLinks');
+    const ham = document.getElementById('hamburger');
+
+    if (ham && nav) {
+      ham.onclick = () => {
+        nav.classList.add('open');
+        nav.style.right = '0';
+      };
+    }
+
+    // CLOSE BUTTON CLICK
+    const closeBtns = document.querySelectorAll('.close-btn');
+    closeBtns.forEach(btn => {
+      btn.onclick = () => {
+        nav.classList.remove('open');
+        nav.style.right = '-100%';
+      };
+    });
+  }
+
+  // Load navbar THEN run init
+  loadFragment("navbar", "navbar.html");
+  setTimeout(initNavbarToggle, 400);  // <--- THIS IS REQUIRED!
+</script>
+
+</body>
+</html>

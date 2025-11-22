@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blog – Boom & Scissor Lift Rental Insights in Delhi NCR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Short, practical posts on boom lifts, scissor lifts, man lifts, safety tips, and access equipment rentals across Delhi NCR industries."
+  />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      color: #000000;
+    }
+
+    main {
+      padding-top: 90px;
+    }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1, h2 {
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .tagline {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #854836;
+      margin-bottom: 6px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #ffb22c;
+      color: #000000;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      transition: 0.3s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background: #854836;
+      color: #ffffff;
+    }
+
+    .section-cta {
+      margin-top: 24px;
+    }
+
+    .blog-intro {
+      max-width: 680px;
+      margin-bottom: 40px;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .blog-card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 26px;
+      border: 1px solid #e0e0e0;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      border-color: #854836;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .blog-tags {
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #854836;
+      margin-bottom: 10px;
+    }
+
+    .blog-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #000;
+    }
+
+    .blog-desc {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .btn-read {
+      margin-top: 14px;
+      display: inline-block;
+      background: #ffb22c;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #000;
+      transition: 0.3s;
+    }
+
+    .btn-read:hover {
+      background: #854836;
+      color: #ffffff;
+    }
+
+    /* Popup enquiry modal */
+    .enquiry-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+
+    .enquiry-modal.open {
+      display: flex;
+    }
+
+    .enquiry-modal-inner {
+      position: relative;
+      width: 100%;
+      max-width: 720px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 10px;
+      background: #f7f7f7;
+    }
+
+    .enquiry-modal-close {
+      position: absolute;
+      top: 10px;
+      right: 16px;
+      font-size: 26px;
+      background: transparent;
+      border: none;
+      color: #000;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    /* Scroll reveal */
+    .reveal-left,
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(40px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal-left {
+      transform: translateX(-40px);
+    }
+
+    .reveal-visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @media (max-width: 900px) {
+      .blog-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <main>
+    <!-- BLOG INTRO + GRID -->
+    <section class="reveal-left">
+      <div class="container">
+        <div class="tagline">Blog · Delhi NCR</div>
+        <h1>Insights on Boom, Scissor & Man Lift Rentals</h1>
+        <p class="blog-intro">
+          Short, practical posts to help you choose the right access equipment, understand safety
+          basics, and see how boom lifts, scissor lifts, and man lifts are actually used across
+          Delhi NCR industries.
+        </p>
+
+        <div class="blog-grid">
+          <!-- CARD 1 -->
+          <article class="blog-card js-open-enquiry">
+            <div class="blog-tags">Access Equipment · Guide</div>
+            <h2 class="blog-title">How to Select the Right Access Platform in Delhi NCR</h2>
+            <p class="blog-desc">
+              Height, outreach, floor condition, and indoor vs outdoor usage all influence which
+              lift is right for you. This guide explains when to choose a boom lift, scissor lift,
+              or man lift for typical Delhi projects.
+            </p>
+            <a href="#" class="btn-read js-open-enquiry">Ask for Equipment Advice</a>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="blog-card js-open-enquiry">
+            <div class="blog-tags">Boom vs Scissor · Comparison</div>
+            <h2 class="blog-title">Boom Lifts vs Scissor Lifts – What Works Better on Your Site?</h2>
+            <p class="blog-desc">
+              Need outreach around façades, or just straight vertical height inside a warehouse?
+              We break down the situations where a boom lift or scissor lift gives better safety,
+              access, and value in Delhi NCR.
+            </p>
+            <a href="#" class="btn-read js-open-enquiry">Compare Lift Types</a>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="blog-card js-open-enquiry">
+            <div class="blog-tags">Delhi NCR · Use Cases</div>
+            <h2 class="blog-title">How Scissor Lifts Help in Warehouses & Malls</h2>
+            <p class="blog-desc">
+              From racking and lighting to high-level cleaning and signage changes, scissor lifts
+              are replacing ladders and scaffolding in modern Delhi warehouses and malls.
+            </p>
+            <a href="#" class="btn-read js-open-enquiry">See Scissor Lift Uses</a>
+          </article>
+
+          <!-- CARD 4 -->
+          <article class="blog-card js-open-enquiry">
+            <div class="blog-tags">Safety · Checklist</div>
+            <h2 class="blog-title">Safety Checks Before Renting a Boom or Man Lift</h2>
+            <p class="blog-desc">
+              Simple checks can avoid major incidents – we highlight what to verify: PPE, ground
+              stability, load limits, emergency controls, and on-site operator briefing.
+            </p>
+            <a href="#" class="btn-read js-open-enquiry">Get a Safety Checklist</a>
+          </article>
+
+          <!-- CARD 5 -->
+          <article class="blog-card js-open-enquiry">
+            <div class="blog-tags">Man Lifts · Delhi</div>
+            <h2 class="blog-title">When a Compact Man Lift is Better Than a Ladder</h2>
+            <p class="blog-desc">
+              For quick one-person access in finished interiors, compact man lifts are safer than
+              ladders and faster to reposition. Ideal in showrooms, hotels, data centres, and offices.
+            </p>
+            <a href="#" class="btn-read js-open-enquiry">Know More About Man Lifts</a>
+          </article>
+
+          <!-- CARD 6 -->
+          <article class="blog-card js-open-enquiry">
+            <div class="blog-tags">Rental Planning · Tips</div>
+            <h2 class="blog-title">Planning Daily & Weekly Rentals for Delhi Projects</h2>
+            <p class="blog-desc">
+              Rental cost depends on height, model, shift timings, and mobilisation. Learn how
+              contractors in Delhi NCR keep budgets under control by planning their access equipment early.
+            </p>
+            <a href="#" class="btn-read js-open-enquiry">Ask for Rental Tips</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA SECTION -->
+    <section class="reveal-right" style="text-align:center;">
+      <div class="container">
+        <div class="tagline">Need help?</div>
+        <h2>Not sure which lift is right for your job?</h2>
+        <p style="max-width:650px;margin:0 auto 20px auto;font-size:15px;color:#555;line-height:1.6;">
+          Skip the guesswork. Share your site location, height requirement, and type of work.
+          We’ll recommend a boom lift, scissor lift, or man lift that fits your project in Delhi NCR.
+        </p>
+        <div class="section-cta">
+          <button class="btn-primary js-open-enquiry">Get Free Consultation</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (BEFORE POPUP FORM, AS REQUESTED) -->
+  <div id="footer"></div>
+
+  <!-- ENQUIRY POPUP -->
+  <div class="enquiry-modal" id="enquiry-modal">
+    <div class="enquiry-modal-inner">
+      <button class="enquiry-modal-close js-close-enquiry" aria-label="Close enquiry form">✖</button>
+      <div id="popup-enquiry-form"></div>
+    </div>
+  </div>
+
+  <script>
+    // Fragment loader
+    function loadFragment(targetId, url) {
+      var container = document.getElementById(targetId);
+      if (!container) return;
+      fetch(url)
+        .then(function (response) { return response.text(); })
+        .then(function (html) { container.innerHTML = html; })
+        .catch(function (error) { console.error("Error loading fragment:", url, error); });
+    }
+
+    loadFragment("navbar", "navbar.html");
+    loadFragment("footer", "footer.html");
+    loadFragment("popup-enquiry-form", "form.html");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      setTimeout(function () {
+        initNavbarToggle();
+        initEnquiryModal();
+        initScrollReveal();
+      }, 400);
+    });
+
+    // NAVBAR TOGGLE – same as other pages
+    function initNavbarToggle() {
+      const nav = document.getElementById("navLinks");
+      const ham = document.getElementById("hamburger");
+      const closeBtns = document.querySelectorAll(".close-btn");
+
+      if (ham && nav) {
+        ham.onclick = function () {
+          nav.classList.add("open");
+          nav.style.right = "0";
+        };
+      }
+
+      closeBtns.forEach(function (btn) {
+        btn.onclick = function () {
+          if (nav) {
+            nav.classList.remove("open");
+            nav.style.right = "-100%";
+          }
+        };
+      });
+    }
+
+    // ENQUIRY MODAL
+    function initEnquiryModal() {
+      const modal = document.getElementById("enquiry-modal");
+      if (!modal) return;
+
+      function openEnquiryModal(e) {
+        if (e) e.preventDefault();
+        modal.classList.add("open");
+      }
+
+      function closeEnquiryModal() {
+        modal.classList.remove("open");
+      }
+
+      const ctas = document.querySelectorAll(".js-open-enquiry");
+      ctas.forEach(function (btn) {
+        btn.addEventListener("click", openEnquiryModal);
+      });
+
+      const closeBtns = document.querySelectorAll(".js-close-enquiry");
+      closeBtns.forEach(function (btn) {
+        btn.addEventListener("click", closeEnquiryModal);
+      });
+
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) {
+          closeEnquiryModal();
+        }
+      });
+    }
+
+    // SCROLL REVEAL
+    function initScrollReveal() {
+      const revealEls = document.querySelectorAll(".reveal-left, .reveal-right");
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("reveal-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add("reveal-visible");
+        });
+      }
+    }
+  </script>
+</body>
+</html>

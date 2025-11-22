@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scissor Lift Rentals in Delhi – Indoor & Outdoor Platforms</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Rent electric and rough-terrain scissor lifts in Delhi NCR. Safe and stable platforms for factories, warehouses, malls, and construction projects."
+  />
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Poppins", sans-serif; }
+    body { background: #f7f7f7; color: #000000; }
+    main { padding-top: 90px; }
+    section { padding: 80px 20px; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h1, h2, h3, h4 { font-weight: 700; color: #000000; }
+
+    .tagline {
+      font-size: 14px; text-transform: uppercase; letter-spacing: 2px;
+      color: #854836; margin-bottom: 10px;
+    }
+
+    .btn-primary {
+      display: inline-block; padding: 12px 22px; border-radius: 999px;
+      background: #ffb22c; color: #000000; text-decoration: none;
+      font-weight: 600; font-size: 14px; text-transform: uppercase;
+      letter-spacing: 0.8px; transition: 0.3s; cursor: pointer;
+    }
+    .btn-primary:hover { background: #854836; color: #ffffff; }
+
+    .section-cta { margin-top: 24px; }
+
+    /* HERO – SCISSOR LIFTS */
+    .hero-scissor {
+      position: relative; color: #ffffff; padding-top: 110px;
+      padding-bottom: 220px; overflow: hidden;
+    }
+    .hero-scissor::before {
+      content: "";
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(120deg, rgba(0,0,0,0.8), rgba(0,0,0,0.7)),
+        url("./images/DS02.jpg"); /* replace with real scissor lift image */
+      background-size: cover; background-position: center;
+      filter: drop-shadow(0 30px 60px rgba(0,0,0,0.5)); z-index: -1;
+    }
+    .hero-scissor-inner {
+      display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+      gap: 40px; align-items: center;
+    }
+    .hero-scissor h1 {
+      font-size: 34px; line-height: 1.25;
+      margin-bottom: 16px; color: #ffffff;
+    }
+    .hero-scissor p { font-size: 16px; color: #e0e0e0; margin-bottom: 18px; }
+    .hero-scissor-badges {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px;
+    }
+    .hero-scissor-badge {
+      font-size: 12px; text-transform: uppercase; letter-spacing: 1px;
+      border-radius: 999px; border: 1px solid #333; padding: 6px 12px;
+      color: #ffb22c; background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-scissor-right {
+      background: rgba(0,0,0,0.65); border-radius: 14px;
+      padding: 24px; border: 1px solid #333333;
+    }
+    .hero-scissor-right h3 { color: #ffb22c; margin-bottom: 10px; font-size: 18px; }
+    .hero-scissor-list { list-style: none; font-size: 14px; color: #f0f0f0; line-height: 1.6; }
+    .hero-scissor-list li::before { content: "• "; color: #ffb22c; }
+
+    /* RANGE SECTION – CARDS NOT TABLE */
+    .range-section { background: #ffffff; }
+    .range-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px; margin-top: 24px;
+    }
+    .range-card {
+      background: #f7f7f7; border-radius: 10px;
+      padding: 18px; border: 1px solid #e0e0e0;
+      display: flex; flex-direction: column;
+      justify-content: space-between;
+      transition: 0.3s;
+    }
+    .range-card:hover {
+      border-color: #854836;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+      background: #ffb22c33;
+    }
+    .range-label {
+      font-size: 13px; text-transform: uppercase; letter-spacing: 1px;
+      color: #854836; margin-bottom: 4px; font-weight: 600;
+    }
+    .range-title { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .range-detail { font-size: 14px; color: #555; margin-bottom: 6px; }
+    .range-meta { font-size: 13px; color: #777; margin-bottom: 10px; }
+    .range-card .btn-primary {
+      align-self: flex-start; font-size: 13px; padding: 10px 16px;
+    }
+
+    /* KEY FEATURES SECTION */
+    .features-section { background: #f7f7f7; }
+    .features-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px; margin-top: 24px;
+    }
+    .feature-card {
+      background: #ffffff; border-radius: 10px;
+      padding: 18px; border: 1px solid #e0e0e0;
+      transition: 0.3s;
+    }
+    .feature-card:hover {
+      border-color: #854836;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .feature-title { font-size: 16px; margin-bottom: 6px; }
+    .feature-text { font-size: 14px; color: #555; }
+
+    /* SAFETY SECTION – SPLIT LAYOUT */
+    .safety-section { background: #ffffff; }
+    .safety-inner {
+      display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.7fr);
+      gap: 40px; align-items: flex-start;
+    }
+    .safety-box {
+      background: #f7f7f7; border-radius: 10px;
+      padding: 18px; border: 1px solid #e0e0e0;
+    }
+    .safety-list {
+      list-style: none; font-size: 14px; color: #555; margin-top: 10px;
+    }
+    .safety-list li { margin-bottom: 8px; }
+    .safety-list li::before {
+      content: "✔ "; color: #854836; font-weight: 600;
+    }
+
+    /* GALLERY SECTION – IMAGE GRID ONLY (NO TEXT) */
+    .gallery-section { background: #f7f7f7; }
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px; margin-top: 24px;
+    }
+    .gallery-tile {
+      background-size: cover; background-position: center;
+      background-color: #000; border-radius: 10px;
+      padding-bottom: 70%; /* aspect ratio */
+      cursor: pointer; position: relative;
+      overflow: hidden; transition: 0.3s;
+    }
+    .gallery-tile::after {
+      content: "VIEW & GET QUOTE";
+      position: absolute; inset: auto 0 0 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+      color: #fff; font-size: 11px; letter-spacing: 1px;
+      text-align: center; padding: 6px 4px; opacity: 0;
+      transform: translateY(100%); transition: 0.3s;
+    }
+    .gallery-tile:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    }
+    .gallery-tile:hover::after {
+      opacity: 1; transform: translateY(0);
+    }
+
+    .g-sci-1 { background-image: url("./images/DB02.jpg"); }
+    .g-sci-2 { background-image: url("./images/DB04.jpg"); }
+    .g-sci-3 { background-image: url("./images/DB08.jpg"); }
+    .g-sci-4 { background-image: url("./images/DBS01.jpg"); }
+
+    .gallery-note {
+      font-size: 12px; color: #777;
+      margin-top: 8px;
+    }
+
+    /* ENQUIRY SECTION */
+    .enquiry-wrapper { background: #ffffff; }
+    .enquiry-top { text-align: center; margin-bottom: 30px; }
+    .enquiry-top h2 { font-size: 26px; margin-bottom: 8px; }
+    .enquiry-top p { font-size: 15px; color: #555; max-width: 640px; margin: auto; }
+
+    /* POPUP ENQUIRY FORM */
+    .enquiry-modal {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.7);
+      display: none; align-items: center; justify-content: center;
+      z-index: 2000; padding: 20px;
+    }
+    .enquiry-modal.open { display: flex; }
+    .enquiry-modal-inner {
+      position: relative; width: 100%; max-width: 720px;
+      max-height: 90vh; overflow-y: auto;
+      border-radius: 10px; background: #f7f7f7;
+    }
+    .enquiry-modal-close {
+      position: absolute; top: 10px; right: 16px;
+      font-size: 26px; background: none;
+      border: none; cursor: pointer;
+    }
+
+    /* SECTION HEADER SHARED */
+    .section-header { margin-bottom: 30px; }
+    .section-header h2 { font-size: 28px; margin-bottom: 10px; }
+    .section-header p { font-size: 16px; color: #555; max-width: 650px; }
+
+    /* SCROLL REVEAL */
+    .reveal-left, .reveal-right {
+      opacity: 0; transform: translateX(40px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal-left { transform: translateX(-40px); }
+    .reveal-visible { opacity: 1; transform: translateX(0); }
+
+    /* RESPONSIVE */
+    @media (max-width: 1000px) {
+      .range-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 900px) {
+      .hero-scissor-inner { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .safety-inner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 650px) {
+      section { padding: 60px 16px; }
+      .range-grid, .features-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .hero-scissor h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero-scissor reveal-left">
+      <div class="container hero-scissor-inner">
+        <div>
+          <div class="tagline" style="color: #ffb22c;">Scissor Lifts · Delhi NCR</div>
+          <h1>Scissor lift rentals for safe indoor & outdoor work</h1>
+          <p>
+            Hire electric and rough-terrain scissor lifts for factories, warehouses, malls,
+            fit-out projects, and building maintenance across Delhi NCR.
+          </p>
+
+          <div class="hero-scissor-badges">
+            <span class="hero-scissor-badge">Electric scissor lifts</span>
+            <span class="hero-scissor-badge">Rough-terrain platforms</span>
+          </div>
+
+          <a href="#" class="btn-primary js-open-enquiry">Plan Your Scissor Lift Rental</a>
+        </div>
+
+        <div class="hero-scissor-right">
+          <h3>Flat, secure platforms for people & tools</h3>
+          <ul class="hero-scissor-list">
+            <li>Stable platforms with guard rails and safety controls.</li>
+            <li>Ideal where straight vertical access is needed with space to work.</li>
+            <li>Units suitable for both indoor projects and outdoor construction sites.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- RANGE SECTION -->
+    <section class="range-section reveal-right">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Scissor lift range</div>
+          <h2>Scissor lift sizes for different heights</h2>
+          <p>
+            Choose the scissor lift height and footprint that best fits your site – from compact
+            units for narrow aisles to larger rough-terrain platforms for outdoor work.
+          </p>
+        </div>
+
+        <div class="range-grid">
+          <div class="range-card">
+            <div>
+              <div class="range-label">Compact Electric</div>
+              <div class="range-title">Up to ~19 ft</div>
+              <div class="range-detail">For indoor fit-out, light maintenance, and low-height access.</div>
+              <div class="range-meta">Ideal in offices, showrooms, and small production areas.</div>
+            </div>
+            <a href="#" class="btn-primary js-open-enquiry">Check Availability</a>
+          </div>
+
+          <div class="range-card">
+            <div>
+              <div class="range-label">Standard Warehouse</div>
+              <div class="range-title">Up to ~26 ft</div>
+              <div class="range-detail">Designed for racking, lighting, and service runs.</div>
+              <div class="range-meta">Common in warehouses, DCs, and retail back-end zones.</div>
+            </div>
+            <a href="#" class="btn-primary js-open-enquiry">Get Rental Quote</a>
+          </div>
+
+          <div class="range-card">
+            <div>
+              <div class="range-label">Rough-Terrain</div>
+              <div class="range-title">Around ~40 ft</div>
+              <div class="range-detail">For outdoor slabs, open yards, and construction sites.</div>
+              <div class="range-meta">Handles gradients and unfinished surfaces better.</div>
+            </div>
+            <a href="#" class="btn-primary js-open-enquiry">Book Outdoor Unit</a>
+          </div>
+
+          <div class="range-card">
+            <div>
+              <div class="range-label">Low-Level Access</div>
+              <div class="range-title">Approx. 10–16 ft</div>
+              <div class="range-detail">Quick access where ladders are not safe or allowed.</div>
+              <div class="range-meta">Useful in tight corridors, plant rooms, and service areas.</div>
+            </div>
+            <a href="#" class="btn-primary js-open-enquiry">Discuss Your Height</a>
+          </div>
+        </div>
+
+        <div class="section-cta" style="text-align:center;">
+          <a href="#" class="btn-primary js-open-enquiry">Not Sure Which Size? Ask Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section reveal-left">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Key advantages</div>
+          <h2>Why teams choose our scissor lifts in Delhi</h2>
+          <p>
+            Each scissor lift is selected and maintained to make height work safer and more organised
+            for your technicians, electricians, and fit-out teams.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3 class="feature-title">Stable work area</h3>
+            <p class="feature-text">
+              Wide platforms with guard rails – enough space for people, tools, and materials.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-title">Indoor-friendly options</h3>
+            <p class="feature-text">
+              Electric models with low noise and zero local emissions for malls and factories.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-title">Compact manoeuvring</h3>
+            <p class="feature-text">
+              Narrow models that can move through aisles, racks, and finished interiors.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-title">Regular maintenance</h3>
+            <p class="feature-text">
+              Machines are checked on schedule to minimise breakdowns at site.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-title">Operator guidance</h3>
+            <p class="feature-text">
+              Basic handover and control familiarisation when the lift reaches your site.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3 class="feature-title">Used across Delhi NCR</h3>
+            <p class="feature-text">
+              Deployed in factories, logistics hubs, retail interiors, and commercial buildings.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-cta" style="text-align:center;">
+          <a href="#" class="btn-primary js-open-enquiry">Speak to Our Rental Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAFETY SECTION -->
+    <section class="safety-section reveal-right">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Safety & compliance</div>
+          <h2>Safety checks before each scissor lift goes on hire</h2>
+          <p>
+            Safety is built into how we prepare and hand over each scissor lift – from basic inspection
+            to on-site guidance for your team.
+          </p>
+        </div>
+
+        <div class="safety-inner">
+          <div class="safety-box">
+            <h3>What we inspect before dispatch</h3>
+            <ul class="safety-list">
+              <li>Visual check of structure, tyres, rails, and platform condition.</li>
+              <li>Operational test of lift, lower, steering, and emergency controls.</li>
+              <li>Verification of guard rails, gates, and access points.</li>
+              <li>Battery or fuel level and basic housekeeping before loading.</li>
+            </ul>
+          </div>
+
+          <div class="safety-box">
+            <h3>Support when the lift reaches your site</h3>
+            <ul class="safety-list">
+              <li>Basic operating guidance for your team or assigned operator.</li>
+              <li>Emphasis on safe usage, load limits, and platform discipline.</li>
+              <li>Contact point for clarifications or support during the rental period.</li>
+            </ul>
+            <div class="section-cta">
+              <a href="#" class="btn-primary js-open-enquiry">Request Safety-Compliant Rental</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION – IMAGES ONLY -->
+    <section class="gallery-section reveal-left">
+      <div class="container">
+        <div class="section-header">
+          <div class="tagline">Gallery</div>
+          <h2>Scissor lifts in real Delhi NCR projects</h2>
+          <p>
+            Some visual examples of how scissor lifts are used across warehouses, malls, and
+            industrial facilities in and around Delhi.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-tile g-sci-1 js-open-enquiry"></div>
+          <div class="gallery-tile g-sci-2 js-open-enquiry"></div>
+          <div class="gallery-tile g-sci-3 js-open-enquiry"></div>
+          <div class="gallery-tile g-sci-4 js-open-enquiry"></div>
+        </div>
+
+        <p class="gallery-note">
+          *Images are indicative only. Exact scissor lift models supplied will depend on availability
+          and suitability for your site conditions.
+        </p>
+
+        <div class="section-cta" style="text-align:center;">
+          <a href="#" class="btn-primary js-open-enquiry">Use Similar Lifts for Your Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENQUIRY SECTION -->
+    <section id="enquiry-section" class="enquiry-wrapper reveal-right">
+      <div class="container">
+        <div class="enquiry-top">
+          <div class="tagline">Enquiry</div>
+          <h2>Get a scissor lift quote in Delhi NCR</h2>
+          <p>
+            Share your working height, project duration, and location. We’ll suggest the most suitable
+            scissor lift options and send a clear, itemised proposal.
+          </p>
+        </div>
+
+        <div id="page-enquiry-form"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <!-- POPUP ENQUIRY -->
+  <div class="enquiry-modal" id="enquiry-modal">
+    <div class="enquiry-modal-inner">
+      <button class="enquiry-modal-close js-close-enquiry">✖</button>
+      <div id="popup-enquiry-form"></div>
+    </div>
+  </div>
+
+  <script>
+    // Fragment loader
+    function loadFragment(targetId, url) {
+      var container = document.getElementById(targetId);
+      if (!container) return;
+      fetch(url)
+        .then(function (response) { return response.text(); })
+        .then(function (html) { container.innerHTML = html; })
+        .catch(function (error) { console.error("Error loading fragment:", url, error); });
+    }
+
+    loadFragment("navbar", "navbar.html");
+    loadFragment("footer", "footer.html");
+    loadFragment("page-enquiry-form", "form.html");
+    loadFragment("popup-enquiry-form", "form.html");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      setTimeout(function () {
+        initNavbarToggle();
+        initEnquiryModal();
+        initScrollReveal();
+      }, 400);
+    });
+
+    // NAVBAR toggle (same as other pages)
+    function initNavbarToggle() {
+      const nav = document.getElementById('navLinks');
+      const ham = document.getElementById('hamburger');
+      const closeBtns = document.querySelectorAll('.close-btn');
+
+      if (ham && nav) {
+        ham.onclick = function () {
+          nav.classList.add('open');
+          nav.style.right = '0';
+        };
+      }
+
+      closeBtns.forEach(function (btn) {
+        btn.onclick = function () {
+          if (nav) {
+            nav.classList.remove('open');
+            nav.style.right = '-100%';
+          }
+        };
+      });
+    }
+
+    // ENQUIRY MODAL
+    function initEnquiryModal() {
+      var modal = document.getElementById("enquiry-modal");
+      if (!modal) return;
+
+      function openEnquiryModal(e) {
+        if (e) e.preventDefault();
+        modal.classList.add("open");
+      }
+      function closeEnquiryModal() {
+        modal.classList.remove("open");
+      }
+
+      var ctas = document.querySelectorAll(".js-open-enquiry");
+      ctas.forEach(function (btn) {
+        btn.addEventListener("click", openEnquiryModal);
+      });
+
+      var closeBtns = document.querySelectorAll(".js-close-enquiry");
+      closeBtns.forEach(function (btn) {
+        btn.addEventListener("click", closeEnquiryModal);
+      });
+
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) {
+          closeEnquiryModal();
+        }
+      });
+    }
+
+    // SCROLL REVEAL
+    function initScrollReveal() {
+      var revealEls = document.querySelectorAll(".reveal-left, .reveal-right");
+      if ("IntersectionObserver" in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("reveal-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+
+        revealEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add("reveal-visible"); });
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!-- FORM FILE – form.html -->
+<section class="enquiry-section">
+  <div class="enquiry-container">
+
+    <!-- LEFT SIDE CONTENT -->
+    <div class="enquiry-left">
+      <h2>SEND US YOUR ENQUIRY</h2>
+      <p>
+        Reach out to us for boom lifts, scissor lifts, and man lift rentals in Delhi.
+        Share your requirement and we’ll send you a customized quote.
+      </p>
+
+      <p class="highlight">FAST RESPONSE • BEST RENTAL RATES • PROFESSIONAL SUPPORT</p>
+
+      <div class="contact-details">
+        <p><strong>CALL:</strong> <a href="tel:+919999999999">+91 99999 99999</a></p>
+        <p><strong>EMAIL:</strong> <a href="mailto:info@boomliftrentalsdelhi.com">info@boomliftrentalsdelhi.com</a></p>
+        <p><strong>WORKING HOURS:</strong> Mon – Sat, 9:00 AM to 7:00 PM</p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="enquiry-right">
+      <h3>ENQUIRY FORM FOR BOOM LIFTS / SCISSOR LIFTS</h3>
+
+      <form action="contact.php" method="POST">
+        <input type="text" name="full_name" placeholder="FULL NAME*" required>
+        <input type="email" name="email" placeholder="EMAIL ADDRESS*" required>
+        <input type="tel" name="contact" placeholder="CONTACT NUMBER*" required>
+        <input type="text" name="area" placeholder="AREA / LOCATION*" required>
+
+        <select name="equipment_type" required>
+          <option value="" disabled selected>-- SELECT EQUIPMENT --</option>
+          <option value="Scissor Lift">SCISSOR LIFT</option>
+          <option value="Boom Lift">BOOM LIFT</option>
+          <option value="Others">OTHERS</option>
+        </select>
+
+        <button type="submit" class="submit-btn">REQUEST TO GET QUOTE</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CSS ================= -->
+<style>
+  * { box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+  .enquiry-section {
+    width: 100%;
+    padding: 80px 20px;
+    background: #F7F7F7;
+  }
+
+  .enquiry-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+  }
+
+  /* LEFT SIDE */
+  .enquiry-left { flex: 1; }
+  .enquiry-left h2 { font-size: 32px; color: #000; margin-bottom: 12px; }
+  .enquiry-left p { font-size: 16px; color: #555; margin-bottom: 12px; }
+  .highlight { font-weight: 600; color: #FFB22C; margin-bottom: 18px; }
+
+  .contact-details p { color: #000; font-size: 15px; margin-bottom: 6px; }
+  .contact-details a {
+    color: #854836;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact-details a:hover { text-decoration: underline; }
+
+  /* RIGHT SIDE (FORM) */
+  .enquiry-right {
+    flex: 1;
+    background: #854836;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+  }
+
+  .enquiry-right h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    letter-spacing: 1px;
+  }
+
+  form input,
+  form select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    background: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #854836;         /* text inside input */
+  }
+
+  ::placeholder { color: #854836; font-weight: 500; }
+
+  form select option { color: #000; }
+
+  /* BUTTON */
+  .submit-btn {
+    background: white;
+    color: #000;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .submit-btn:hover {
+    background: #FFB22C;
+    color: #000;
+  }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    .enquiry-container { flex-direction: column; }
+    .enquiry-right { margin-top: 20px; }
+  }
+</style>

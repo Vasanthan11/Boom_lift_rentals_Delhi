@@ -1,0 +1,181 @@
+<!-- NAVBAR FILE – navbar.html -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- LOGO -->
+    <div class="logo">
+      <span class="line-one">BOOMLIFT RENTALS</span>
+      <span class="line-two">DELHI</span>
+    </div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">☰</div>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links" id="navLinks">
+      <!-- CLOSE BUTTON (only for mobile panel) -->
+      <li class="close-btn" onclick="toggleMenu()">✖</li>
+
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="boom-lift-rentals.html">BOOM LIFT RENTALS</a></li>
+      <li><a href="scissor-lift-rentals.html">SCISSOR LIFT RENTALS</a></li>
+      <li><a href="blog.html">BLOG</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+      <li><a href="https://wa.me/919999999999" class="whatsapp-btn" target="_blank">WhatsApp</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .navbar {
+    width: 100%;
+    background: #111;
+    color: white;
+    padding: 12px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+  }
+
+  .nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* LOGO (different font) */
+  .logo {
+    font-family: 'Bebas Neue', sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.1;
+  }
+  .logo .line-one {
+    font-size: 24px;
+    letter-spacing: 2px;
+    display: block;
+  }
+  .logo .line-two {
+    font-size: 34px;
+    letter-spacing: 4px;
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #f7b500;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: 0.3s;
+  }
+
+  .nav-links li a:hover {
+    color: #f7b500;
+  }
+
+  .whatsapp-btn {
+    background: #25d366;
+    padding: 10px 16px;
+    margin: 0px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    color: #ffffff;
+  }
+
+  .whatsapp-btn:hover {
+    background: #1eba5d;   /* only bg changes */
+    color: #ffffff !important; /* force text stay white */
+  }
+
+  .hamburger {
+    font-size: 32px;
+    cursor: pointer;
+    display: none;
+    user-select: none;
+  }
+
+  /* close button hidden by default (desktop) */
+  .close-btn {
+    display: none;
+  }
+
+  /* =============== MOBILE =============== */
+  @media (max-width: 768px) {
+    .hamburger {
+      display: block;
+    }
+
+    .nav-links {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      flex-direction: column;
+      width: 75%;
+      height: 100vh;
+      background: #222;
+      padding-top: 80px;
+      text-align: center;
+      transition: right 0.4s ease;
+    }
+
+    .nav-links li {
+      margin: 15px 0;
+      width: 100%;
+      align-items: center;
+    }
+
+    .nav-links li a {
+      display: block;
+      font-size: 18px;
+      padding: 12px;
+      align-items: center;
+    }
+
+    /* show X only when panel is open */
+    .nav-links.open .close-btn {
+      display: block;
+      position: absolute;
+      top: 15px;
+      right: -160px;
+      font-size: 32px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  }
+</style>
+
+<!-- <script>
+  function toggleMenu() {
+    const nav = document.getElementById('navLinks');
+
+    if (nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      nav.style.right = '-100%';
+    } else {
+      nav.classList.add('open');
+      nav.style.right = '0';
+    }
+  }
+</script> -->
